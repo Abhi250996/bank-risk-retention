@@ -1,0 +1,20 @@
+{
+    "dataset_name": "customer_features",
+    "records": 5000,
+    "features": [
+        "age",
+        "income",
+        "tenure_months",
+        "account_balance",
+        "monthly_transactions",
+        "monthly_spend",
+        "complaints",
+        "credit_card",
+        "loan",
+        "digital_usage",
+        "balance_to_income",
+        "spend_to_income",
+        "complaints_per_year"
+    ],
+    "target": "churn"
+}
